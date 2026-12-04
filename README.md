@@ -35,7 +35,7 @@ Hibernate crée et met à jour les tables avec `spring.jpa.hibernate.ddl-auto=up
 1. Cloner le dépôt :
 
 ```bash
-git clone https://github.com/isradebbabi/AutoLoc.git
+git clone https://github.com/amalMOK/AutoLoc.git
 cd AutoLoc
 ```
 
